@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: #047857;
+  --color-background: #f5f7f6;
+  --color-heading: #18251f;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-heading);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
